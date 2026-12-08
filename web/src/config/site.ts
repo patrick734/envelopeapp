@@ -15,7 +15,7 @@ export const SITE = {
     envelopes: "0xfcf544E5e12d386Cb4E95fF33C6bF5a23E2DDdf4" as `0x${string}` | "",
     feeVault: "0xD181558F7701EF07f4D86a489FF6459bD12eB95f" as `0x${string}` | "",
     /** The $GIFT token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x0c04ffc898a658077ed16016d416a4cfd9ad10b9" as `0x${string}` | "",
   },
   /** Block Envelopes was deployed at. */
   deployBlock: 20130679,
